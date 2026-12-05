@@ -1,0 +1,6 @@
+{
+  "name": "شنو نطيب؟",
+  "description": "تطبيق مغربي بالدارجة كيقترح عليك وصفات عملية على حساب المكونات اللي عندك فالدار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
